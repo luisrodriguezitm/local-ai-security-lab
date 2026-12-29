@@ -30,13 +30,13 @@ Consulta el análisis completo en **[docs/requisitos-hardware.md](docs/requisito
 ## Evidencias
 
 ### 1. Peso en disco y consumo real (`ollama list` / `ollama ps`)
-![Uso de memoria y CPU en Ollama](screenshots/01-ollama-list-ps.png)
+![Uso de memoria y CPU en Ollama](screenshots/01-consumo.jpg)
 
 ### 2. Latencia al conectar Claude Code a Ollama
-![Latencia de Claude Code v2.1.358 con modelo local](screenshots/02-claude-code-latencia.png)
+![Latencia de Claude Code v2.1.358 con modelo local](screenshots/02-claudee.jpg)
 
 ### 3. Respuesta del modelo personalizado (`qwen35-4k`)
-![Respuesta de qwen35-4k mostrando Thinking en inglés](screenshots/03-qwen35-4k-respuesta.jpg)
+![Respuesta de qwen35-4k mostrando Thinking en inglés](screenshots/03-qwen35-4k.jpg)
 
 ## Cómo replicarlo
 
