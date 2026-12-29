@@ -1,5 +1,4 @@
 # local-ai-security-lab
-# local-ai-security-lab
 
 Laboratorio práctico de **IA local con Ollama** ejecutado en un portátil de **8 GB de RAM**, enfocado en entender consumo real de hardware, configuración mediante `Modelfile`, límites al conectar interfaces externas en terminal y consideraciones de privacidad (ejecución offline vs. nube).
 
